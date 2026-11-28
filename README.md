@@ -1,8 +1,8 @@
 # SAFKart
 
-SAFKart is a local commerce platform connecting customers, local shops, and delivery partners through one connected ecosystem.
+SAFKart is a local commerce and home-services platform connecting customers, local shops, delivery partners, and service professionals through one connected ecosystem.
 
-This repository contains the SAFKart public launch website, where users can learn about the platform and download the available SAFKart applications.
+This repository contains the SAFKart public launch website, where users can learn about the platform, review the Privacy Policy, and download the available SAFKart applications.
 
 ## 🌐 Live Website
 
@@ -10,11 +10,12 @@ This repository contains the SAFKart public launch website, where users can lear
 
 ## 🌐 SAFKart Ecosystem
 
-The SAFKart platform connects three main roles:
+The SAFKart platform connects four main roles:
 
 - 🛒 Customer
 - 🏪 Shop
 - 🛵 Delivery Partner
+- 🛠️ Service Provider
 
 ### Order Journey
 
@@ -40,13 +41,13 @@ Customer receives the order
 
 Customers can:
 
-- Browse products
-- Search for products
-- Filter products by category
-- Add products to cart
-- Place orders
-- Track orders
-- Receive purchases from local shops
+- Browse products and local home services
+- Search for products or services (electricians, plumbers, carpenters, welders)
+- Filter products and services by category
+- Add products to cart or book local services
+- Place orders and service bookings
+- Track orders and arrivals
+- Receive purchases and home services locally
 
 ### 🏪 Shop App
 
@@ -70,17 +71,28 @@ Delivery partners can:
 - Deliver orders to customers
 - Complete deliveries
 
+### 🛠️ Services App
+
+Service providers (electricians, plumbers, carpenters, welders, and other local professionals) can:
+
+- Receive customer service bookings booked via the Customer App
+- View service details and customer locations
+- Manage active service assignments
+- Update booking and completion status
+- Track service history and earnings
+
 ## ✨ Website Features
 
 - Modern responsive design
 - Mobile-first interface
 - SAFKart green and white visual identity
 - Interactive order journey
-- Customer, Shop and Delivery role flows
-- Product filtering demonstration
+- Customer, Shop, Delivery, and Service Provider role flows
+- Product & service filtering demonstration
 - Interactive navigation
 - 3D delivery concept
-- Direct APK download section
+- Direct APK download section for all 4 apps
+- Dedicated Privacy Policy page (`privacy-policy.html`)
 - Lightweight static website
 
 ## 📂 Project Structure
@@ -89,10 +101,12 @@ Delivery partners can:
 SAFKart/
 │
 ├── index.html
+├── privacy-policy.html
 ├── style.css
 ├── script.js
 │
 └── apks/
     ├── safkart_customer.apk
     ├── safkart_shop.apk
-    └── safkart_delivery.apk 
+    ├── safkart_delivery.apk
+    └── safkart_services.apk 

@@ -500,7 +500,7 @@ if (scene) {
 
 const journey = [
     {
-        icon: "🛒",
+        icon: '<img src="assets/hero/safkart-cart.png" alt="Order cart">',
         role: "CUSTOMER",
         title: "Order placed",
         description:
@@ -508,7 +508,7 @@ const journey = [
         status: "ORDER PLACED"
     },
     {
-        icon: "🏪",
+        icon: '<img src="assets/hero/shop.png" alt="SAFKart shop">',
         role: "SHOP",
         title: "Order being prepared",
         description:
@@ -516,7 +516,7 @@ const journey = [
         status: "READY FOR PICKUP"
     },
     {
-        icon: "🛵",
+        icon: '<img src="assets/hero/rider.png" alt="Delivery rider">',
         role: "DELIVERY",
         title: "Pickup confirmed",
         description:
@@ -524,7 +524,7 @@ const journey = [
         status: "OUT FOR DELIVERY"
     },
     {
-        icon: "✓",
+        icon: '<img src="assets/hero/safkart-delivered.svg" alt="Order delivered">',
         role: "CUSTOMER",
         title: "Delivered",
         description:
@@ -634,7 +634,7 @@ const roles = {
 
     customer: {
 
-        icon: "🛒",
+        icon: '<img src="assets/hero/safkart-cart.png" alt="Customer App cart">',
 
         mini:
             "CUSTOMER APP",
@@ -643,23 +643,23 @@ const roles = {
             "CUSTOMER FLOW",
 
         title:
-            "Find it. Filter it. Order it.",
+            "Shop products. Book services.",
 
         description:
-            "The customer journey stays simple, from discovering nearby products to tracking the order.",
+            "Order daily essentials from nearby shops or book local services like electricians, plumbers, carpenters and welders — all inside the Customer App.",
 
         steps: [
-            "Browse categories & products",
-            "Filter by what you need",
-            "Add to cart & checkout",
-            "Track the order"
+            "Browse products & local services",
+            "Filter essentials or pick a service",
+            "Add to cart or confirm booking",
+            "Track delivery or technician arrival"
         ]
     },
 
 
     shop: {
 
-        icon: "🏪",
+        icon: '<img src="assets/hero/shop.png" alt="Shop App storefront">',
 
         mini:
             "SHOP APP",
@@ -684,13 +684,13 @@ const roles = {
 
     delivery: {
 
-        icon: "🛵",
+        icon: '<img src="assets/hero/rider.png" alt="Delivery App rider">',
 
         mini:
             "DELIVERY APP",
 
         kicker:
-            "DELIVERY BOY FLOW",
+            "DELIVERY PARTNER FLOW",
 
         title:
             "Accept. Pick up. Deliver.",
@@ -703,6 +703,31 @@ const roles = {
             "Accept a delivery",
             "Pickup verification",
             "Deliver to customer"
+        ]
+    },
+
+
+    service: {
+
+        icon: '<img src="assets/hero/safkart-services.png" alt="Services App toolbox">',
+
+        mini:
+            "SERVICES APP",
+
+        kicker:
+            "SERVICE PROVIDER FLOW",
+
+        title:
+            "Accept. Arrive. Resolve.",
+
+        description:
+            "Built for electricians, plumbers, carpenters, welders and local technicians to manage bookings placed through the Customer App.",
+
+        steps: [
+            "Receive customer service bookings",
+            "Review service details & location",
+            "Arrive & complete the job",
+            "Update status & track earnings"
         ]
     }
 };
@@ -736,7 +761,7 @@ function setRole(role) {
 
 
     if (object) {
-        object.textContent =
+        object.innerHTML =
             data.icon;
     }
 
@@ -866,6 +891,30 @@ const products = [
         "🐾",
         "Pet essentials",
         "Pet"
+    ],
+
+    [
+        "⚡",
+        "Electrician",
+        "Home Service"
+    ],
+
+    [
+        "🔧",
+        "Plumber",
+        "Home Service"
+    ],
+
+    [
+        "🪚",
+        "Carpenter",
+        "Home Service"
+    ],
+
+    [
+        "🔥",
+        "Welder",
+        "Home Service"
     ]
 ];
 

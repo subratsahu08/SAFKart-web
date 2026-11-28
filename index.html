@@ -1,614 +1,663 @@
 <!doctype html>
 <html lang="en">
+
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#16a34a">
-<meta name="description" content="SAFKart — local groceries and everyday essentials, connected from shop to doorstep.">
-<title>SAFKart — Local shopping, beautifully connected</title>
-<link rel="stylesheet" href="style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#16a34a">
+  <meta name="description"
+    content="SAFKart — local groceries, everyday essentials, and trusted home services, connected in one ecosystem.">
+  <title>SAFKart — Local shopping & services, beautifully connected</title>
+  <link rel="icon" type="image/png" sizes="128x128" href="assets/favicon.png">
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="apple-touch-icon" href="assets/logo.png">
+  <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-<div id="app">
+  <div id="app">
 
-<header class="header">
+    <header class="header">
 
-  <a class="logo" href="#home" aria-label="SAFKart home">
-    <span>S</span> SAF<span>Kart</span>
-  </a>
-
-  <button
-    class="menu"
-    id="menu"
-    type="button"
-    aria-label="Open navigation"
-    aria-expanded="false"
-  >
-    <i></i>
-    <i></i>
-  </button>
-
-  <nav id="nav">
-    <a href="#home">Home</a>
-    <a href="#journey">Journey</a>
-    <a href="#roles">Flows</a>
-    <a href="#download">Apps</a>
-  </nav>
-
-</header>
-
-
-<main>
-
-<section class="hero" id="home">
-
-  <div class="hero-copy">
-
-    <p class="kicker">
-      LOCAL COMMERCE / ONE CONNECTED EXPERIENCE
-    </p>
-
-    <h1>
-      Daily essentials.<br>
-      <strong>Delivered differently.</strong>
-    </h1>
-
-    <p class="lead">
-      SAFKart brings customers, local shops and delivery partners together —
-      from the first tap to the final doorstep.
-    </p>
-
-    <div class="actions">
-      <a class="primary" href="#journey">
-        Explore the journey <b>↓</b>
+      <a class="logo" href="#home" aria-label="SAFKart home">
+        <img class="logo-mark" src="assets/logo.png" alt="SAFKart logo" width="34" height="34">
+        <span class="logo-text">SAF<span>Kart</span></span>
       </a>
-    </div>
 
-  </div>
-
-
-  <div
-    class="hero-3d"
-    id="hero3d"
-    aria-label="SAFKart delivery journey animation"
-  >
-
-    <div class="grid-floor"></div>
-
-    <div class="halo h1"></div>
-    <div class="halo h2"></div>
-
-
-    <div class="scene-route">
-
-      <div class="route r1"></div>
-      <div class="route r2"></div>
-      <div class="route r3"></div>
-
-    </div>
-
-
-    <div class="scene-place home-place" id="homePlace">
-
-      <div class="place-building">
-        <img
-          src="assets/hero/home.png"
-          alt="SAFKart Home"
-        >
-      </div>
-
-      <span class="scene-label">
-        HOME
-      </span>
-
-    </div>
-
-
-    <div class="scene-place shop-place" id="shopPlace">
-
-      <div class="place-building">
-        <img
-          src="assets/hero/shop.png"
-          alt="SAFKart Shop"
-        >
-      </div>
-
-      <span class="scene-label">
-        SHOP
-      </span>
-
-    </div>
-
-
-    <div class="scene-place customer-place" id="customerPlace">
-
-      <div class="place-building">
-        <img
-          src="assets/hero/customer.png"
-          alt="SAFKart Customer"
-        >
-      </div>
-
-      <span class="scene-label">
-        CUSTOMER
-      </span>
-
-    </div>
-
-
-    <div
-      class="safkart-cube"
-      id="safkartCube"
-      aria-label="SAFKart products"
-    >
-
-      <img
-        src="assets/hero/safkart-cube.png"
-        alt="SAFKart groceries"
-      >
-
-    </div>
-
-
-    <div
-      class="delivery-rider"
-      id="deliveryRider"
-      aria-label="SAFKart delivery rider"
-    >
-
-      <img
-        class="rider-image"
-        src="assets/hero/rider.png"
-        alt="SAFKart delivery rider"
-      >
-
-    </div>
-
-
-    <div
-      class="payment"
-      id="payment"
-      aria-hidden="true"
-    ></div>
-
-
-    <div
-      class="handover"
-      id="handover"
-      aria-hidden="true"
-    ></div>
-
-
-    <div
-      class="delivery-status"
-      id="deliveryStatus"
-      aria-live="polite"
-    >
-      RIDING TO SHOP
-    </div>
-
-  </div>
-
-</section>
-
-
-<section class="ticker">
-
-  <div>
-    <span>GROCERIES</span> ✦
-    <span>VEGETABLES</span> ✦
-    <span>FRUITS</span> ✦
-    <span>PET FOOD</span> ✦
-    <span>BABY CARE</span> ✦
-    <span>DAILY ESSENTIALS</span> ✦
-    <span>GROCERIES</span> ✦
-    <span>VEGETABLES</span>
-  </div>
-
-</section>
-
-
-<section class="journey section" id="journey">
-
-  <div class="section-head">
-
-    <p class="kicker">
-      01 / ORDER JOURNEY
-    </p>
-
-    <h2>
-      Watch one order<br>
-      <strong>move through SAFKart.</strong>
-    </h2>
-
-    <p>
-      Tap each stage. The network reacts as the order moves forward.
-    </p>
-
-  </div>
-
-
-  <div class="journey-stage">
-
-    <div class="network-line">
-      <span id="progressLine"></span>
-    </div>
-
-    <div
-      class="journey-node active"
-      data-step="0"
-    >
-      <b>01</b>
-      <span>🛒</span>
-      <strong>Order</strong>
-      <small>Customer</small>
-    </div>
-
-    <div
-      class="journey-node"
-      data-step="1"
-    >
-      <b>02</b>
-      <span>🏪</span>
-      <strong>Prepare</strong>
-      <small>Shop</small>
-    </div>
-
-    <div
-      class="journey-node"
-      data-step="2"
-    >
-      <b>03</b>
-      <span>🛵</span>
-      <strong>Pickup</strong>
-      <small>Delivery</small>
-    </div>
-
-    <div
-      class="journey-node"
-      data-step="3"
-    >
-      <b>04</b>
-      <span>✓</span>
-      <strong>Delivered</strong>
-      <small>Customer</small>
-    </div>
-
-  </div>
-
-
-  <div
-    class="journey-info"
-    id="journeyInfo"
-  >
-
-    <div class="big-icon">
-      🛒
-    </div>
-
-    <div>
-
-      <p class="kicker">
-        CUSTOMER
-      </p>
-
-      <h3>
-        Order placed
-      </h3>
-
-      <p>
-        Choose products, filter what you need,
-        add them to the cart and check out.
-      </p>
-
-    </div>
-
-    <span class="status">
-      ORDER PLACED
-    </span>
-
-  </div>
-
-</section>
-
-
-<section class="roles section" id="roles">
-
-  <div class="section-head">
-
-    <p class="kicker">
-      02 / ROLE FLOWS
-    </p>
-
-    <h2>
-      Three roles.<br>
-      <strong>Three focused experiences.</strong>
-    </h2>
-
-  </div>
-
-
-  <div
-    class="role-switch"
-    role="tablist"
-  >
-
-    <button
-      class="selected"
-      data-role="customer"
-      type="button"
-    >
-      Customer
-    </button>
-
-    <button
-      data-role="shop"
-      type="button"
-    >
-      Shop owner
-    </button>
-
-    <button
-      data-role="delivery"
-      type="button"
-    >
-      Delivery boy
-    </button>
-
-  </div>
-
-
-  <div
-    class="role-card"
-    id="roleCard"
-  >
-
-    <div class="role-visual">
-
-      <div
-        class="role-object"
-        id="roleObject"
-      >
-        🛒
-      </div>
-
-      <span id="roleMini">
-        CUSTOMER APP
-      </span>
-
-    </div>
-
-
-    <div class="role-content">
-
-      <p
-        class="kicker"
-        id="roleKicker"
-      >
-        CUSTOMER FLOW
-      </p>
-
-      <h3 id="roleTitle">
-        Find it. Filter it. Order it.
-      </h3>
-
-      <p id="roleDesc">
-        The customer journey stays simple,
-        from discovering nearby products to tracking the order.
-      </p>
-
-      <div
-        class="steps"
-        id="roleSteps"
-      ></div>
-
-    </div>
-
-  </div>
-
-</section>
-
-
-<section
-  class="filter section"
-  id="customer-filter"
->
-
-  <div>
-
-    <p class="kicker">
-      03 / CUSTOMER FILTER FLOW
-    </p>
-
-    <h2>
-      Less searching.<br>
-      <strong>More finding.</strong>
-    </h2>
-
-    <p class="muted">
-      A lightweight interactive example of how customers
-      can narrow everyday products.
-    </p>
-
-  </div>
-
-
-  <div class="filter-ui">
-
-    <div class="search">
-
-      <span>⌕</span>
-
-      <input
-        id="search"
-        type="search"
-        placeholder="Search essentials..."
-        aria-label="Search products"
-      >
-
-    </div>
-
-
-    <div class="filters">
-
-      <button
-        class="on"
-        data-filter="all"
-        type="button"
-      >
-        All
+      <button class="menu" id="menu" type="button" aria-label="Open navigation" aria-expanded="false">
+        <i></i>
+        <i></i>
       </button>
 
-      <button
-        data-filter="Grocery"
-        type="button"
-      >
-        Grocery
-      </button>
+      <nav id="nav">
+        <a href="#home">Home</a>
+        <a href="#journey">Journey</a>
+        <a href="#roles">Flows</a>
+        <a href="#download">Apps</a>
+        <a href="privacy-policy.html">Privacy Policy</a>
+      </nav>
 
-      <button
-        data-filter="Vegetable"
-        type="button"
-      >
-        Vegetables
-      </button>
-
-      <button
-        data-filter="Pet"
-        type="button"
-      >
-        Pet
-      </button>
-
-      <button
-        data-filter="Baby"
-        type="button"
-      >
-        Baby
-      </button>
-
-    </div>
+    </header>
 
 
-    <div
-      class="products"
-      id="products"
-    ></div>
+    <main>
 
+      <section class="hero" id="home">
 
-    <p
-      class="result"
-      id="result"
-      aria-live="polite"
-    ></p>
+        <div class="hero-copy">
 
-  </div>
+          <p class="kicker">
+            LOCAL COMMERCE / ONE CONNECTED EXPERIENCE
+          </p>
 
-</section>
+          <h1>
+            Daily essentials.<br>
+            <strong>Delivered differently.</strong>
+          </h1>
 
+          <p class="lead">
+            SAFKart brings customers, local shops, delivery partners and local service
+            professionals together — from daily essentials to home services.
+          </p>
 
-<section
-  class="download section"
-  id="download"
->
+          <div class="actions">
+            <a class="primary" href="#journey">
+              Explore the journey <b>↓</b>
+            </a>
+          </div>
 
-  <div class="download-box">
-
-    <div>
-
-      <p class="kicker">
-        04 / LAUNCH
-      </p>
-
-      <h2>
-        One network.<br>
-        <strong>Your role.</strong>
-      </h2>
-
-      <p class="muted">
-        Choose the SAFKart app built for how you use the network.
-      </p>
-
-    </div>
-
-
-    <div class="apk-list">
-
-      <a href="apks/safkart_customer.apk">
-
-        <span>🛒</span>
-
-        <div>
-          <small>SAFKART</small>
-          <b>Customer App</b>
         </div>
 
-        <em>↓</em>
 
-      </a>
+        <div class="hero-3d" id="hero3d" aria-label="SAFKart delivery journey animation">
+
+          <div class="grid-floor"></div>
+
+          <div class="halo h1"></div>
+          <div class="halo h2"></div>
 
 
-      <a href="apks/safkart_shop.apk">
+          <div class="scene-route">
 
-        <span>🏪</span>
+            <div class="route r1"></div>
+            <div class="route r2"></div>
+            <div class="route r3"></div>
 
-        <div>
-          <small>SAFKART</small>
-          <b>Shop App</b>
+          </div>
+
+
+          <div class="scene-place home-place" id="homePlace">
+
+            <div class="place-building">
+              <img src="assets/hero/home.png" alt="SAFKart Home">
+            </div>
+
+            <span class="scene-label">
+              HOME
+            </span>
+
+          </div>
+
+
+          <div class="scene-place shop-place" id="shopPlace">
+
+            <div class="place-building">
+              <img src="assets/hero/shop.png" alt="SAFKart Shop">
+            </div>
+
+            <span class="scene-label">
+              SHOP
+            </span>
+
+          </div>
+
+
+          <div class="scene-place customer-place" id="customerPlace">
+
+            <div class="place-building">
+              <img src="assets/hero/customer.png" alt="SAFKart Customer">
+            </div>
+
+            <span class="scene-label">
+              CUSTOMER
+            </span>
+
+          </div>
+
+
+          <div class="safkart-cube" id="safkartCube" aria-label="SAFKart products">
+
+            <img src="assets/hero/safkart-cube.png" alt="SAFKart groceries">
+
+          </div>
+
+
+          <div class="delivery-rider" id="deliveryRider" aria-label="SAFKart delivery rider">
+
+            <img class="rider-image" src="assets/hero/rider.png" alt="SAFKart delivery rider">
+
+          </div>
+
+
+          <div class="payment" id="payment" aria-hidden="true"></div>
+
+
+          <div class="handover" id="handover" aria-hidden="true"></div>
+
+
+          <div class="delivery-status" id="deliveryStatus" aria-live="polite">
+            RIDING TO SHOP
+          </div>
+
         </div>
 
-        <em>↓</em>
-
-      </a>
+      </section>
 
 
-      <a href="apks/safkart_delivery.apk">
-
-        <span>🛵</span>
+      <section class="ticker">
 
         <div>
-          <small>SAFKART</small>
-          <b>Delivery App</b>
+          <span>GROCERIES</span> ✦
+          <span>VEGETABLES</span> ✦
+          <span>FRUITS</span> ✦
+          <span>ELECTRICIANS</span> ✦
+          <span>PLUMBERS</span> ✦
+          <span>CARPENTERS</span> ✦
+          <span>WELDERS</span> ✦
+          <span>DAILY ESSENTIALS</span> ✦
+          <span>GROCERIES</span> ✦
+          <span>VEGETABLES</span> ✦
+          <span>FRUITS</span> ✦
+          <span>ELECTRICIANS</span> ✦
+          <span>PLUMBERS</span> ✦
+          <span>CARPENTERS</span> ✦
+          <span>WELDERS</span> ✦
+          <span>DAILY ESSENTIALS</span> ✦
         </div>
 
-        <em>↓</em>
+      </section>
 
-      </a>
 
-    </div>
+      <section class="journey section" id="journey">
+
+        <div class="section-head">
+
+          <p class="kicker">
+            01 / ORDER JOURNEY
+          </p>
+
+          <h2>
+            Watch one order<br>
+            <strong>move through SAFKart.</strong>
+          </h2>
+
+          <p>
+            Tap each stage. The network reacts as the order moves forward.
+          </p>
+
+        </div>
+
+
+        <div class="journey-stage">
+
+          <div class="network-line">
+            <span id="progressLine"></span>
+          </div>
+
+          <div class="journey-node active" data-step="0">
+            <b>01</b>
+            <span><img src="assets/hero/safkart-cart.png" alt="Order cart"></span>
+            <strong>Order</strong>
+            <small>Customer</small>
+          </div>
+
+          <div class="journey-node" data-step="1">
+            <b>02</b>
+            <span><img src="assets/hero/shop.png" alt="SAFKart shop"></span>
+            <strong>Prepare</strong>
+            <small>Shop</small>
+          </div>
+
+          <div class="journey-node" data-step="2">
+            <b>03</b>
+            <span><img src="assets/hero/rider.png" alt="Delivery rider"></span>
+            <strong>Pickup</strong>
+            <small>Delivery</small>
+          </div>
+
+          <div class="journey-node" data-step="3">
+            <b>04</b>
+            <span><img src="assets/hero/safkart-delivered.svg" alt="Order delivered"></span>
+            <strong>Delivered</strong>
+            <small>Customer</small>
+          </div>
+
+        </div>
+
+
+        <div class="journey-info" id="journeyInfo">
+
+          <div class="big-icon">
+            <img src="assets/hero/safkart-cart.png" alt="Order cart">
+          </div>
+
+          <div>
+
+            <p class="kicker">
+              CUSTOMER
+            </p>
+
+            <h3>
+              Order placed
+            </h3>
+
+            <p>
+              Choose products, filter what you need,
+              add them to the cart and check out.
+            </p>
+
+          </div>
+
+          <span class="status">
+            ORDER PLACED
+          </span>
+
+        </div>
+
+      </section>
+
+
+      <section class="roles section" id="roles">
+
+        <div class="section-head">
+
+          <p class="kicker">
+            02 / ROLE FLOWS
+          </p>
+
+          <h2>
+            Four roles.<br>
+            <strong>Four focused experiences.</strong>
+          </h2>
+
+        </div>
+
+
+        <div class="role-switch" role="tablist">
+
+          <button class="selected" data-role="customer" type="button">
+            Customer
+          </button>
+
+          <button data-role="shop" type="button">
+            Shop owner
+          </button>
+
+          <button data-role="delivery" type="button">
+            Delivery partner
+          </button>
+
+          <button data-role="service" type="button">
+            Service provider
+          </button>
+
+        </div>
+
+
+        <div class="role-card" id="roleCard">
+
+          <div class="role-visual">
+
+            <div class="role-object" id="roleObject">
+              <img src="assets/hero/safkart-cart.png" alt="Customer App cart">
+            </div>
+
+            <span id="roleMini">
+              CUSTOMER APP
+            </span>
+
+          </div>
+
+
+          <div class="role-content">
+
+            <p class="kicker" id="roleKicker">
+              CUSTOMER FLOW
+            </p>
+
+            <h3 id="roleTitle">
+              Find it. Filter it. Order it.
+            </h3>
+
+            <p id="roleDesc">
+              The customer journey stays simple,
+              from discovering nearby products to tracking the order.
+            </p>
+
+            <div class="steps" id="roleSteps"></div>
+
+          </div>
+
+        </div>
+
+      </section>
+
+
+      <section class="filter section" id="customer-filter">
+
+        <div>
+
+          <p class="kicker">
+            03 / CUSTOMER FILTER FLOW
+          </p>
+
+          <h2>
+            Less searching.<br>
+            <strong>More finding.</strong>
+          </h2>
+
+          <p class="muted">
+            A lightweight interactive example of how customers can narrow
+            everyday products and local home services already built into the Customer App.
+          </p>
+
+        </div>
+
+
+        <div class="filter-ui">
+
+          <div class="search">
+
+            <span>⌕</span>
+
+            <input id="search" type="search" placeholder="Search essentials or services..."
+              aria-label="Search products and services">
+
+          </div>
+
+
+          <div class="filters">
+
+            <button class="on" data-filter="all" type="button">
+              All
+            </button>
+
+            <button data-filter="Grocery" type="button">
+              Grocery
+            </button>
+
+            <button data-filter="Vegetable" type="button">
+              Vegetables
+            </button>
+
+            <button data-filter="Home Service" type="button">
+              Services
+            </button>
+
+            <button data-filter="Pet" type="button">
+              Pet
+            </button>
+
+            <button data-filter="Baby" type="button">
+              Baby
+            </button>
+
+          </div>
+
+
+          <div class="products" id="products"></div>
+
+
+          <p class="result" id="result" aria-live="polite"></p>
+
+        </div>
+
+      </section>
+
+
+      <section class="download section" id="download">
+
+        <div class="download-box">
+
+          <div>
+
+            <p class="kicker">
+              04 / LAUNCH
+            </p>
+
+            <h2>
+              One network.<br>
+              <strong>Your role.</strong>
+            </h2>
+
+            <p class="muted">
+              Choose the SAFKart app built for how you use the network. Customers can shop
+              local products and book home services (electricians, plumbers and more) directly
+              inside the Customer App; service providers use the Services App.
+            </p>
+
+          </div>
+
+
+          <div class="apk-list">
+
+            <a href="apks/safkart_customer.apk" download>
+
+              <span><img src="assets/hero/safkart-cart.png" alt="Customer App cart"></span>
+
+              <div>
+                <small>SAFKART • CUSTOMERS</small>
+                <b>Customer App</b>
+                <span class="apk-desc">Order groceries &amp; book local services (electrician, plumber &amp;
+                  more)</span>
+              </div>
+
+              <em>↓</em>
+
+            </a>
+
+
+            <a href="apks/safkart_shop.apk" download>
+
+              <span><img src="assets/hero/shop.png" alt="Shop App storefront"></span>
+
+              <div>
+                <small>SAFKART • MERCHANTS</small>
+                <b>Shop App</b>
+                <span class="apk-desc">Manage shop profile, product listings, inventory &amp; orders</span>
+              </div>
+
+              <em>↓</em>
+
+            </a>
+
+
+            <a href="apks/safkart_delivery.apk" download>
+
+              <span><img src="assets/hero/rider.png" alt="Delivery App rider"></span>
+
+              <div>
+                <small>SAFKART • RIDERS</small>
+                <b>Delivery App</b>
+                <span class="apk-desc">Receive delivery assignments &amp; complete doorstep drop-offs</span>
+              </div>
+
+              <em>↓</em>
+
+            </a>
+
+
+            <a href="apks/safkart_services.apk" download>
+
+              <span><img src="assets/hero/safkart-services.png" alt="Services App toolbox"></span>
+
+              <div>
+                <small>SAFKART • SERVICE PROVIDERS</small>
+                <b>Services App</b>
+                <span class="apk-desc">For electricians, plumbers, carpenters, welders &amp; local pros</span>
+              </div>
+
+              <em>↓</em>
+
+            </a>
+
+          </div>
+
+
+          <a class="policy-banner" href="privacy-policy.html">
+
+            <div>
+              <small>LEGAL &amp; DATA SAFETY</small>
+              <b>SAFKart Privacy Policy</b>
+              <span class="apk-desc">Covers Customer, Shop, Delivery &amp; Services Apps • Effective 24 November
+                2026</span>
+            </div>
+
+            <em>→</em>
+
+          </a>
+
+        </div>
+
+      </section>
+
+    </main>
+
+
+    <footer class="footer">
+
+      <div class="footer-inner">
+
+        <div class="footer-top">
+
+          <div class="footer-brand">
+
+            <a class="logo footer-logo" href="#home">
+              <img class="logo-mark" src="assets/logo.png" alt="SAFKart logo" width="40" height="40">
+              <span class="logo-text">SAF<span>Kart</span></span>
+            </a>
+
+            <p class="footer-desc">
+              Connecting customers, local shops, delivery partners and service
+              professionals in one unified digital ecosystem.
+            </p>
+
+          </div>
+
+
+          <div class="footer-group">
+            <h3>Quick Links</h3>
+            <ul>
+              <li><a href="#home">Home</a></li>
+              <li><a href="#journey">Order Journey</a></li>
+              <li><a href="#roles">Role Flows</a></li>
+              <li><a href="#customer-filter">Filter Demo</a></li>
+              <li><a href="#download">Download Apps</a></li>
+              <li><a href="privacy-policy.html">Privacy Policy</a></li>
+            </ul>
+          </div>
+
+
+          <div class="footer-group">
+            <h3>Platforms &amp; Apps</h3>
+            <ul class="footer-icon-list">
+              <li>
+                <a href="apks/safkart_customer.apk" download>
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <rect x="7" y="2.5" width="10" height="19" rx="2" />
+                    <line x1="11" y1="18.5" x2="13" y2="18.5" />
+                  </svg>
+                  <span>Android — Customer App</span>
+                </a>
+              </li>
+              <li>
+                <a href="apks/safkart_shop.apk" download>
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <rect x="7" y="2.5" width="10" height="19" rx="2" />
+                    <line x1="11" y1="18.5" x2="13" y2="18.5" />
+                  </svg>
+                  <span>Android — Shop App</span>
+                </a>
+              </li>
+              <li>
+                <a href="apks/safkart_delivery.apk" download>
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <rect x="7" y="2.5" width="10" height="19" rx="2" />
+                    <line x1="11" y1="18.5" x2="13" y2="18.5" />
+                  </svg>
+                  <span>Android — Delivery App</span>
+                </a>
+              </li>
+              <li>
+                <a href="apks/safkart_services.apk" download>
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <rect x="7" y="2.5" width="10" height="19" rx="2" />
+                    <line x1="11" y1="18.5" x2="13" y2="18.5" />
+                  </svg>
+                  <span>Android — Services App</span>
+                </a>
+              </li>
+            </ul>
+          </div>
+
+
+          <div class="footer-group">
+            <h3>Contact</h3>
+            <ul class="footer-icon-list">
+              <li>
+                <a href="mailto:safkartindia@gmail.com">
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <rect x="3" y="5" width="18" height="14" rx="2" />
+                    <path d="M3 7l9 6 9-6" />
+                  </svg>
+                  <span>safkartindia@gmail.com</span>
+                </a>
+              </li>
+              <li>
+                <a href="tel:+918260993038">
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path
+                      d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0 1 22 16.92z" />
+                  </svg>
+                  <span>+91 8260993038</span>
+                </a>
+              </li>
+              <li class="footer-static">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M12 21s-6-5.33-6-10a6 6 0 1 1 12 0c0 4.67-6 10-6 10z" />
+                  <circle cx="12" cy="11" r="2.2" />
+                </svg>
+                <span>Online E-commerce Platform, India</span>
+              </li>
+            </ul>
+          </div>
+
+        </div>
+
+
+        <div class="footer-bottom">
+          <p class="footer-copy">
+            © <span id="year"></span> SAFKart. All rights reserved.
+          </p>
+
+          <div class="footer-bottom-links">
+            <a href="#home">Home</a>
+            <a href="#download">Apps</a>
+            <a href="privacy-policy.html">Privacy Policy</a>
+            <a href="mailto:safkartindia@gmail.com">Contact</a>
+          </div>
+        </div>
+
+      </div>
+
+    </footer>
 
   </div>
 
-</section>
 
-</main>
-
-
-<footer class="footer">
-
-  <a
-    class="logo"
-    href="#home"
-  >
-    <span>S</span> SAF<span>Kart</span>
-  </a>
-
-  <p>
-    Local essentials. One connected network.
-  </p>
-
-  <small>
-    © <span id="year"></span> SAFKart
-  </small>
-
-</footer>
-
-</div>
-
-
-<script src="script.js"></script>
+  <script src="script.js"></script>
 
 </body>
+
 </html>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="checkBg" x1="14" y1="8" x2="50" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#22c55e"/>
+      <stop offset="0.55" stop-color="#16a34a"/>
+      <stop offset="1" stop-color="#087a34"/>
+    </linearGradient>
+    <linearGradient id="checkGloss" x1="32" y1="6" x2="32" y2="30" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.38"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Crisp badge circle -->
+  <circle cx="32" cy="32" r="28" fill="url(#checkBg)" stroke="#86efac" stroke-width="2"/>
+
+  <!-- Subtle top gloss highlight -->
+  <ellipse cx="32" cy="18" rx="18" ry="10" fill="url(#checkGloss)"/>
+
+  <!-- Soft checkmark shadow -->
+  <path
+    d="M20.5 34.2L28.8 42.3L44.5 24.7"
+    stroke="#065f27"
+    stroke-opacity="0.38"
+    stroke-width="6.5"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+
+  <!-- Crisp bold checkmark -->
+  <path
+    d="M20.5 32.8L28.8 41L44.5 23.4"
+    stroke="#ffffff"
+    stroke-width="6"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+</svg>
