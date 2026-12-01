@@ -3,6 +3,51 @@ const $$ = (s) => [...document.querySelectorAll(s)];
 
 
 // ============================================================
+// LOCK MOBILE VIEWPORT (DISABLE ZOOM IN / ZOOM OUT)
+// ============================================================
+
+["gesturestart", "gesturechange", "gestureend"].forEach((evt) => {
+    document.addEventListener(evt, (e) => e.preventDefault(), { passive: false });
+});
+
+document.addEventListener(
+    "touchstart",
+    (e) => {
+        if (e.touches && e.touches.length > 1) {
+            e.preventDefault();
+        }
+    },
+    { passive: false }
+);
+
+document.addEventListener(
+    "touchmove",
+    (e) => {
+        if (e.touches && e.touches.length > 1) {
+            e.preventDefault();
+        }
+    },
+    { passive: false }
+);
+
+document.addEventListener(
+    "wheel",
+    (e) => {
+        if (e.ctrlKey || e.metaKey) {
+            e.preventDefault();
+        }
+    },
+    { passive: false }
+);
+
+document.addEventListener("keydown", (e) => {
+    if ((e.ctrlKey || e.metaKey) && ["+", "-", "=", "0"].includes(e.key)) {
+        e.preventDefault();
+    }
+});
+
+
+// ============================================================
 // MOBILE NAV
 // ============================================================
 
@@ -90,17 +135,9 @@ function getRoutePosition(progress) {
     const centerX = width * 0.50;
     const centerY = height * 0.53;
 
-    const radiusX =
-        Math.min(
-            width * 0.38,
-            145
-        );
-
-    const radiusY =
-        Math.min(
-            height * 0.25,
-            105
-        );
+    // Fixed mobile orbit matching the .r1 dashed ellipse
+    const radiusX = 96;
+    const radiusY = 78;
 
     const startAngle =
         -Math.PI / 2;

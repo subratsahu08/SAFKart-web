@@ -15,25 +15,50 @@
 }
 
 html {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
     scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+    touch-action: pan-y;
+    overscroll-behavior-x: none;
 }
 
 body {
     margin: 0;
-    background: var(--bg);
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+    background: #eef4ef;
     color: var(--ink);
     font-family: "DM Sans", sans-serif;
+    touch-action: pan-y;
+    overscroll-behavior-x: none;
+    -webkit-tap-highlight-color: transparent;
+}
+
+#app {
+    width: 100%;
+    max-width: 480px;
+    min-height: 100svh;
+    margin: 0 auto;
     overflow-x: hidden;
+    position: relative;
+    background: var(--bg);
+    box-shadow: 0 0 36px rgba(14, 23, 17, .07);
 }
 
 a {
     text-decoration: none;
     color: inherit;
+    touch-action: manipulation;
 }
 
 button,
 input {
     font: inherit;
+    touch-action: manipulation;
 }
 
 
@@ -45,16 +70,18 @@ input {
     position: fixed;
     z-index: 50;
     top: 0;
-    left: 0;
-    right: 0;
-    height: 68px;
-    padding: 0 18px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100%;
+    max-width: 480px;
+    height: 64px;
+    padding: 0 16px;
     display: flex;
     align-items: center;
     justify-content: space-between;
-    background: rgba(248, 251, 249, .88);
+    background: rgba(248, 251, 249, .92);
     backdrop-filter: blur(18px);
-    border-bottom: 1px solid rgba(223, 232, 225, .8);
+    border-bottom: 1px solid rgba(223, 232, 225, .85);
 }
 
 .logo {
@@ -106,7 +133,7 @@ nav {
 
 nav.open {
     position: absolute;
-    top: 68px;
+    top: 64px;
     left: 12px;
     right: 12px;
     display: grid;
@@ -137,11 +164,11 @@ nav a.active {
    ============================================================ */
 
 .hero {
-    padding: 105px 18px 45px;
-    min-height: 100svh;
+    padding: 86px 16px 34px;
     display: flex;
     flex-direction: column;
-    justify-content: center;
+    justify-content: flex-start;
+    width: 100%;
 }
 
 .hero-copy {
@@ -157,10 +184,10 @@ nav a.active {
 }
 
 .hero h1 {
-    font: 700 clamp(47px, 14vw, 72px) "Space Grotesk";
-    line-height: .93;
-    letter-spacing: -.065em;
-    margin: 22px 0;
+    font: 700 38px "Space Grotesk";
+    line-height: 1.02;
+    letter-spacing: -.05em;
+    margin: 14px 0 14px;
 }
 
 .hero h1 strong,
@@ -170,15 +197,15 @@ h2 strong {
 
 .lead {
     color: var(--muted);
-    font-size: 15px;
-    line-height: 1.7;
-    max-width: 470px;
+    font-size: 14px;
+    line-height: 1.65;
+    margin: 0;
 }
 
 .actions {
     display: grid;
     gap: 9px;
-    margin-top: 25px;
+    margin-top: 20px;
 }
 
 .primary {
@@ -188,7 +215,7 @@ h2 strong {
     align-items: center;
     justify-content: space-between;
     padding: 0 16px;
-    font-size: 12px;
+    font-size: 13px;
     font-weight: 700;
     background: var(--g);
     color: #fff;
@@ -207,10 +234,10 @@ h2 strong {
 .hero-3d {
     position: relative;
     width: 100%;
-    height: 430px;
-    margin-top: 18px;
+    height: 350px;
+    margin-top: 20px;
     overflow: hidden;
-    border-radius: 30px;
+    border-radius: 26px;
 
     background:
         radial-gradient(
@@ -278,13 +305,13 @@ h2 strong {
 }
 
 .h1 {
-    width: 290px;
-    height: 170px;
+    width: 220px;
+    height: 132px;
 }
 
 .h2 {
-    width: 230px;
-    height: 130px;
+    width: 175px;
+    height: 100px;
 
     transform:
         translate(-50%, -50%)
@@ -315,11 +342,11 @@ h2 strong {
 }
 
 .r1 {
-    width: 285px;
-    height: 205px;
+    width: 192px;
+    height: 156px;
 
     left: 50%;
-    top: 52%;
+    top: 53%;
 
     transform:
         translate(-50%, -50%)
@@ -356,8 +383,8 @@ h2 strong {
 /* IMAGE HOLDER */
 
 .place-building {
-    width: 76px;
-    height: 76px;
+    width: 64px;
+    height: 64px;
 
     display: flex;
     align-items: center;
@@ -367,7 +394,7 @@ h2 strong {
 
     border: 1px solid rgba(22, 163, 74, .08);
 
-    border-radius: 22px;
+    border-radius: 18px;
 
     box-shadow:
         0 18px 35px rgba(16, 45, 25, .10);
@@ -403,7 +430,7 @@ h2 strong {
 /* PLACE LABEL */
 
 .scene-label {
-    padding: 6px 10px;
+    padding: 5px 9px;
 
     border-radius: 20px;
 
@@ -415,7 +442,7 @@ h2 strong {
         0 8px 20px rgba(16, 45, 25, .08);
 
     font:
-        700 7px "Space Grotesk";
+        700 7.5px "Space Grotesk";
 
     letter-spacing: .13em;
 
@@ -429,7 +456,7 @@ h2 strong {
 
 .shop-place {
     left: 50%;
-    top: 7%;
+    top: 5%;
 
     transform: translateX(-50%);
 }
@@ -440,8 +467,8 @@ h2 strong {
    ============================================================ */
 
 .home-place {
-    left: 6%;
-    top: 61%;
+    left: 4%;
+    top: 60%;
 }
 
 
@@ -451,7 +478,7 @@ h2 strong {
 
 .customer-place {
     right: 4%;
-    top: 54%;
+    top: 53%;
 }
 
 
@@ -467,8 +494,8 @@ h2 strong {
     left: 50%;
     top: 53%;
 
-    width: 130px;
-    height: 130px;
+    width: 104px;
+    height: 104px;
 
     display: flex;
     align-items: center;
@@ -517,8 +544,8 @@ h2 strong {
     left: 50%;
     top: 53%;
 
-    width: 105px;
-    height: 125px;
+    width: 84px;
+    height: 100px;
 
     transform:
         translate(-50%, -50%);
@@ -571,8 +598,8 @@ h2 strong {
     left: 50%;
     bottom: 2px;
 
-    width: 65px;
-    height: 11px;
+    width: 54px;
+    height: 10px;
 
     transform:
         translateX(-50%);
@@ -597,11 +624,11 @@ h2 strong {
 
     z-index: 30;
 
-    left: 74%;
-    top: 51%;
+    left: 72%;
+    top: 50%;
 
-    width: 35px;
-    height: 35px;
+    width: 32px;
+    height: 32px;
 
     display: grid;
     place-items: center;
@@ -613,7 +640,7 @@ h2 strong {
     box-shadow:
         0 10px 25px rgba(16, 45, 25, .12);
 
-    font-size: 17px;
+    font-size: 15px;
 
     opacity: 0;
 
@@ -637,11 +664,11 @@ h2 strong {
 
     z-index: 25;
 
-    left: 75%;
-    top: 43%;
+    left: 73%;
+    top: 42%;
 
-    width: 30px;
-    height: 30px;
+    width: 28px;
+    height: 28px;
 
     opacity: 0;
 
@@ -664,12 +691,12 @@ h2 strong {
     z-index: 40;
 
     left: 50%;
-    bottom: 5%;
+    bottom: 4.5%;
 
     transform:
         translateX(-50%);
 
-    padding: 7px 11px;
+    padding: 6px 12px;
 
     border-radius: 20px;
 
@@ -685,7 +712,7 @@ h2 strong {
     color: var(--g);
 
     font:
-        700 7px "Space Grotesk";
+        700 8.5px "Space Grotesk";
 
     letter-spacing: .12em;
 
@@ -698,10 +725,12 @@ h2 strong {
    ============================================================ */
 
 .ticker {
+    width: 100%;
+    max-width: 100%;
     overflow: hidden;
     background: #101712;
     color: #fff;
-    padding: 15px 0;
+    padding: 13px 0;
 }
 
 .ticker div {
@@ -724,21 +753,22 @@ h2 strong {
    ============================================================ */
 
 .section {
-    padding: 90px 18px;
+    padding: 52px 16px;
+    width: 100%;
 }
 
 .section-head h2 {
-    font: 700 43px "Space Grotesk";
-    letter-spacing: -.06em;
-    line-height: 1;
-    margin: 17px 0 13px;
+    font: 700 30px "Space Grotesk";
+    letter-spacing: -.045em;
+    line-height: 1.06;
+    margin: 12px 0 10px;
 }
 
 .section-head > p:last-child {
     color: var(--muted);
-    font-size: 13px;
+    font-size: 13.5px;
     line-height: 1.65;
-    max-width: 470px;
+    margin: 0;
 }
 
 
@@ -756,10 +786,10 @@ h2 strong {
 }
 
 .journey-stage {
-    margin: 45px 0 18px;
+    margin: 28px 0 16px;
     display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 7px;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 6px;
     position: relative;
 }
 
@@ -767,7 +797,7 @@ h2 strong {
     position: absolute;
     left: 12%;
     right: 12%;
-    top: 35px;
+    top: 29px;
     height: 2px;
     background: #2a352e;
 }
@@ -783,6 +813,7 @@ h2 strong {
 .journey-node {
     position: relative;
     z-index: 2;
+    min-width: 0;
     text-align: center;
     cursor: pointer;
 }
@@ -791,25 +822,25 @@ h2 strong {
     display: block;
     font: 600 8px "Space Grotesk";
     color: #69736c;
-    margin-bottom: 9px;
+    margin-bottom: 8px;
 }
 
 .journey-node > span {
-    width: 70px;
-    height: 70px;
+    width: 58px;
+    height: 58px;
     border-radius: 50%;
     display: grid;
     place-items: center;
     margin: auto;
     background: #18221b;
     border: 1px solid #2b382f;
-    font-size: 25px;
+    font-size: 22px;
     transition: .35s;
 }
 
 .journey-node > span img {
-    width: 48px;
-    height: 48px;
+    width: 38px;
+    height: 38px;
     object-fit: contain;
     display: block;
     pointer-events: none;
@@ -820,7 +851,7 @@ h2 strong {
     background: #eaf8ee;
     color: var(--ink);
     border-color: #7ee29d;
-    transform: scale(1.08);
+    transform: scale(1.06);
 }
 
 .journey-node strong,
@@ -830,39 +861,43 @@ h2 strong {
 
 .journey-node strong {
     font: 600 11px "Space Grotesk";
-    margin-top: 10px;
+    margin-top: 9px;
 }
 
 .journey-node small {
     color: #7d8880;
     font-size: 9px;
-    margin-top: 3px;
+    margin-top: 2px;
 }
 
 .journey-info {
     background: #f0f8f2;
     color: var(--ink);
-    border-radius: 20px;
-    padding: 20px;
+    border-radius: 18px;
+    padding: 16px;
     display: grid;
-    grid-template-columns: 50px 1fr;
+    grid-template-columns: 46px minmax(0, 1fr);
     gap: 12px;
     align-items: center;
 }
 
+.journey-info > div {
+    min-width: 0;
+}
+
 .big-icon {
-    width: 50px;
-    height: 50px;
-    border-radius: 15px;
+    width: 46px;
+    height: 46px;
+    border-radius: 14px;
     background: #fff;
     display: grid;
     place-items: center;
-    font-size: 23px;
+    font-size: 21px;
 }
 
 .big-icon img {
-    width: 36px;
-    height: 36px;
+    width: 32px;
+    height: 32px;
     object-fit: contain;
     display: block;
     pointer-events: none;
@@ -870,15 +905,15 @@ h2 strong {
 }
 
 .journey-info h3 {
-    font: 700 21px "Space Grotesk";
-    margin: 4px 0;
+    font: 700 18px "Space Grotesk";
+    margin: 3px 0;
 }
 
 .journey-info p:not(.kicker) {
     margin: 0;
     color: var(--muted);
-    font-size: 11px;
-    line-height: 1.6;
+    font-size: 12.5px;
+    line-height: 1.55;
 }
 
 .status {
@@ -888,7 +923,7 @@ h2 strong {
     border-radius: 20px;
     padding: 9px;
     text-align: center;
-    font: 700 8px "Space Grotesk";
+    font: 700 9px "Space Grotesk";
     letter-spacing: .12em;
 }
 
@@ -898,29 +933,24 @@ h2 strong {
    ============================================================ */
 
 .roles {
-    padding-bottom: 70px;
+    padding-bottom: 52px;
 }
 
 .role-switch {
-    display: flex;
-    overflow-x: auto;
-    gap: 7px;
-    padding-bottom: 4px;
-    margin: 20px 0 12px;
-    scrollbar-width: none;
-}
-
-.role-switch::-webkit-scrollbar {
-    display: none;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+    margin: 18px 0 12px;
 }
 
 .role-switch button {
-    flex: 0 0 auto;
+    width: 100%;
+    min-width: 0;
     border: 1px solid var(--line);
     background: #fff;
     border-radius: 30px;
-    padding: 11px 15px;
-    font-size: 11px;
+    padding: 10px;
+    font-size: 12px;
     font-weight: 700;
     min-height: 44px;
 }
@@ -934,12 +964,12 @@ h2 strong {
 .role-card {
     border: 1px solid var(--line);
     background: #fff;
-    border-radius: 26px;
+    border-radius: 22px;
     overflow: hidden;
 }
 
 .role-visual {
-    height: 245px;
+    height: 196px;
     background:
         linear-gradient(
             145deg,
@@ -952,21 +982,21 @@ h2 strong {
 }
 
 .role-object {
-    width: 145px;
-    height: 145px;
+    width: 120px;
+    height: 120px;
     border-radius: 50%;
     background: #fff;
     display: grid;
     place-items: center;
-    font-size: 60px;
+    font-size: 52px;
     box-shadow:
         0 25px 55px rgba(22, 163, 74, .13);
     animation: pulse 4s ease-in-out infinite;
 }
 
 .role-object img {
-    width: 100px;
-    height: 100px;
+    width: 82px;
+    height: 82px;
     object-fit: contain;
     display: block;
     pointer-events: none;
@@ -975,54 +1005,56 @@ h2 strong {
 
 .role-visual > span {
     position: absolute;
-    bottom: 18px;
-    left: 20px;
+    bottom: 14px;
+    left: 16px;
     color: var(--g);
-    font: 700 8px "Space Grotesk";
+    font: 700 8.5px "Space Grotesk";
     letter-spacing: .15em;
 }
 
 .role-content {
-    padding: 26px 21px;
+    padding: 20px 16px;
 }
 
 .role-content h3 {
-    font: 700 32px "Space Grotesk";
-    line-height: 1.02;
-    letter-spacing: -.05em;
-    margin: 13px 0;
+    font: 700 24px "Space Grotesk";
+    line-height: 1.08;
+    letter-spacing: -.04em;
+    margin: 10px 0;
 }
 
 .role-content > p:not(.kicker) {
     color: var(--muted);
-    font-size: 13px;
-    line-height: 1.7;
+    font-size: 13.5px;
+    line-height: 1.65;
+    margin: 0;
 }
 
 .steps {
     display: grid;
     gap: 8px;
-    margin-top: 22px;
+    margin-top: 18px;
 }
 
 .step {
     display: flex;
     align-items: center;
     gap: 10px;
-    font-size: 11px;
+    font-size: 12px;
     font-weight: 700;
 }
 
 .step i {
     font-style: normal;
-    width: 27px;
-    height: 27px;
+    width: 26px;
+    height: 26px;
+    flex: 0 0 auto;
     display: grid;
     place-items: center;
     border-radius: 8px;
     background: var(--soft);
     color: var(--g);
-    font-size: 8px;
+    font-size: 8.5px;
 }
 
 
@@ -1032,25 +1064,33 @@ h2 strong {
 
 .filter {
     display: grid;
-    gap: 35px;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 22px;
     background: #f1f8f3;
+}
+
+.filter > div {
+    min-width: 0;
 }
 
 .muted {
     color: var(--muted);
-    font-size: 13px;
-    line-height: 1.75;
+    font-size: 13.5px;
+    line-height: 1.65;
+    margin: 0;
 }
 
 .filter-ui {
     background: #fff;
     border: 1px solid var(--line);
-    border-radius: 24px;
-    padding: 15px;
+    border-radius: 22px;
+    padding: 14px;
+    min-width: 0;
+    width: 100%;
 }
 
 .search {
-    height: 48px;
+    height: 46px;
     border: 1px solid var(--line);
     border-radius: 14px;
     display: flex;
@@ -1068,6 +1108,7 @@ h2 strong {
     border: 0;
     outline: 0;
     width: 100%;
+    min-width: 0;
     font-size: 16px;
     background: transparent;
     color: var(--ink);
@@ -1075,25 +1116,20 @@ h2 strong {
 
 .filters {
     display: flex;
+    flex-wrap: wrap;
     gap: 6px;
-    overflow-x: auto;
     margin: 12px 0;
-    padding-bottom: 3px;
-    scrollbar-width: none;
-}
-
-.filters::-webkit-scrollbar {
-    display: none;
+    padding-bottom: 0;
 }
 
 .filters button {
-    min-height: 42px;
+    min-height: 38px;
     white-space: nowrap;
     border: 1px solid var(--line);
     background: #fff;
-    border-radius: 22px;
+    border-radius: 20px;
     padding: 0 12px;
-    font-size: 10px;
+    font-size: 11px;
     font-weight: 700;
 }
 
@@ -1105,36 +1141,37 @@ h2 strong {
 
 .products {
     display: grid;
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 8px;
 }
 
 .product-card {
-    padding: 14px;
-    border-radius: 17px;
+    min-width: 0;
+    padding: 12px;
+    border-radius: 15px;
     background: #f7faf8;
     display: grid;
-    gap: 5px;
+    gap: 4px;
     animation: pop .3s ease;
 }
 
 .product-card .emoji {
-    font-size: 29px;
+    font-size: 26px;
 }
 
 .product-card b {
-    font: 700 11px "Space Grotesk";
+    font: 700 12px "Space Grotesk";
 }
 
 .product-card small {
-    font-size: 9px;
+    font-size: 10.5px;
     color: var(--muted);
 }
 
 .result {
     margin: 11px 0 0;
     color: var(--muted);
-    font-size: 9px;
+    font-size: 11px;
 }
 
 
@@ -1143,16 +1180,22 @@ h2 strong {
    ============================================================ */
 
 .download {
-    padding-top: 25px;
+    padding-top: 32px;
 }
 
 .download-box {
     background: #101712;
     color: #fff;
-    border-radius: 28px;
-    padding: 29px 20px;
+    border-radius: 22px;
+    padding: 24px 16px;
     display: grid;
-    gap: 30px;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 22px;
+    min-width: 0;
+}
+
+.download-box > div {
+    min-width: 0;
 }
 
 .download-box .kicker {
@@ -1160,39 +1203,40 @@ h2 strong {
 }
 
 .download-box h2 {
-    font: 700 42px "Space Grotesk";
-    letter-spacing: -.06em;
-    line-height: 1;
-    margin: 15px 0;
+    font: 700 28px "Space Grotesk";
+    letter-spacing: -.045em;
+    line-height: 1.08;
+    margin: 10px 0 12px;
 }
 
 .apk-list {
     display: grid;
+    grid-template-columns: minmax(0, 1fr);
     gap: 8px;
 }
 
 .apk-list a {
-    min-height: 66px;
+    min-height: 62px;
     border: 1px solid #2a352e;
     border-radius: 15px;
     background: #172019;
     display: flex;
     align-items: center;
-    gap: 12px;
+    gap: 11px;
     padding: 10px 12px;
 }
 
 .apk-list a > span {
-    font-size: 25px;
-    width: 38px;
+    font-size: 24px;
+    width: 36px;
     display: grid;
     place-items: center;
     flex: 0 0 auto;
 }
 
 .apk-list a > span img {
-    width: 36px;
-    height: 36px;
+    width: 34px;
+    height: 34px;
     object-fit: contain;
     display: block;
     pointer-events: none;
@@ -1201,6 +1245,7 @@ h2 strong {
 
 .apk-list div {
     flex: 1;
+    min-width: 0;
 }
 
 .apk-list small,
@@ -1209,20 +1254,20 @@ h2 strong {
 }
 
 .apk-list small {
-    font: 700 7px "Space Grotesk";
+    font: 700 8px "Space Grotesk";
     letter-spacing: .14em;
     color: #7d8880;
 }
 
 .apk-list b {
-    font-size: 12px;
-    margin-top: 4px;
+    font-size: 13px;
+    margin-top: 3px;
 }
 
 .apk-list .apk-desc,
 .policy-banner .apk-desc {
     display: block;
-    font-size: 11px;
+    font-size: 11.5px;
     line-height: 1.45;
     color: #9ba89f;
     margin-top: 3px;
@@ -1243,6 +1288,11 @@ h2 strong {
     gap: 12px;
     padding: 13px 14px;
     transition: border-color .2s, background-color .2s;
+}
+
+.policy-banner > div {
+    flex: 1;
+    min-width: 0;
 }
 
 .policy-banner:hover {
@@ -1281,35 +1331,42 @@ h2 strong {
 .footer {
     background: #0d2419;
     color: #fff;
-    padding: 46px 20px 36px;
+    padding: 38px 16px 30px;
 }
 
 .footer-inner {
-    max-width: 980px;
+    width: 100%;
+    max-width: 100%;
     margin: 0 auto;
 }
 
 .footer-top {
     display: grid;
-    gap: 34px;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 28px;
 }
 
 .footer-brand {
     display: grid;
-    gap: 16px;
+    gap: 14px;
     align-content: start;
+    min-width: 0;
+}
+
+.footer-group {
+    min-width: 0;
 }
 
 .footer-logo {
-    font-size: 22px;
-    gap: 11px;
+    font-size: 21px;
+    gap: 10px;
     color: #fff;
 }
 
 .footer-logo .logo-mark {
-    width: 40px;
-    height: 40px;
-    border-radius: 12px;
+    width: 38px;
+    height: 38px;
+    border-radius: 11px;
     box-shadow: 0 10px 24px rgba(0, 0, 0, .22);
 }
 
@@ -1319,14 +1376,14 @@ h2 strong {
 
 .footer-desc {
     margin: 0;
-    max-width: 320px;
+    max-width: 100%;
     color: #9cb3a5;
     font-size: 13.5px;
     line-height: 1.65;
 }
 
 .footer-group h3 {
-    margin: 0 0 14px;
+    margin: 0 0 12px;
     font: 700 14px "Space Grotesk";
     letter-spacing: -.01em;
     color: #fff;
@@ -1337,7 +1394,7 @@ h2 strong {
     margin: 0;
     padding: 0;
     display: grid;
-    gap: 11px;
+    gap: 10px;
 }
 
 .footer-group li a,
@@ -1345,6 +1402,8 @@ h2 strong {
     display: inline-flex;
     align-items: center;
     gap: 9px;
+    max-width: 100%;
+    overflow-wrap: anywhere;
     color: #9cb3a5;
     font-size: 13.5px;
     line-height: 1.5;
@@ -1368,12 +1427,12 @@ h2 strong {
 }
 
 .footer-bottom {
-    margin-top: 38px;
-    padding-top: 24px;
+    margin-top: 32px;
+    padding-top: 22px;
     border-top: 1px solid rgba(255, 255, 255, .10);
     text-align: center;
     display: grid;
-    gap: 14px;
+    gap: 12px;
 }
 
 .footer-copy {
@@ -1386,7 +1445,7 @@ h2 strong {
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
-    gap: 10px 24px;
+    gap: 10px 20px;
 }
 
 .footer-bottom-links a {
@@ -1399,34 +1458,24 @@ h2 strong {
     color: #7ee29d;
 }
 
-@media (min-width: 760px) {
-    .footer {
-        padding: 58px 24px 40px;
-    }
-
-    .footer-top {
-        grid-template-columns: 1.35fr 0.85fr 1fr 1.05fr;
-        gap: 28px;
-    }
-}
-
 
 /* ============================================================
    PRIVACY POLICY PAGE
    ============================================================ */
 
 .policy-main {
-    padding-top: 68px;
+    padding-top: 64px;
 }
 
 .policy-wrap {
-    max-width: 820px;
+    width: 100%;
+    max-width: 100%;
     margin: 0 auto;
-    padding: 0 18px;
+    padding: 0 16px;
 }
 
 .policy-hero {
-    padding: 34px 0 36px;
+    padding: 26px 0 28px;
     background:
         radial-gradient(
             circle at 50% 0%,
@@ -1446,7 +1495,7 @@ h2 strong {
     background: #fff;
     font: 700 11px "Space Grotesk";
     color: var(--ink);
-    margin-bottom: 20px;
+    margin-bottom: 18px;
 }
 
 .policy-back:hover {
@@ -1455,10 +1504,10 @@ h2 strong {
 }
 
 .policy-hero h1 {
-    font: 700 clamp(38px, 10vw, 56px) "Space Grotesk";
-    line-height: .96;
-    letter-spacing: -.055em;
-    margin: 14px 0 16px;
+    font: 700 36px "Space Grotesk";
+    line-height: 1.02;
+    letter-spacing: -.05em;
+    margin: 12px 0 14px;
 }
 
 .policy-hero h1 strong {
@@ -1466,13 +1515,14 @@ h2 strong {
 }
 
 .policy-meta {
-    margin-top: 24px;
+    margin-top: 20px;
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
-    gap: 10px;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 9px;
 }
 
 .meta-item {
+    min-width: 0;
     background: #fff;
     border: 1px solid var(--line);
     border-radius: 16px;
@@ -1498,7 +1548,7 @@ h2 strong {
     font-size: 13px;
     line-height: 1.45;
     color: var(--ink);
-    word-break: break-word;
+    overflow-wrap: anywhere;
 }
 
 .meta-item a,
@@ -1513,8 +1563,11 @@ h2 strong {
     display: flex;
     flex-wrap: nowrap;
     overflow-x: auto;
+    max-width: 100%;
+    touch-action: pan-x pan-y;
+    -webkit-overflow-scrolling: touch;
     gap: 8px;
-    margin-top: 22px;
+    margin-top: 20px;
     padding-bottom: 6px;
     scrollbar-width: none;
 }
@@ -1542,41 +1595,44 @@ h2 strong {
 }
 
 .policy-body {
-    padding: 32px 0 64px;
+    padding: 26px 0 48px;
 }
 
 .policy-stack {
     display: grid;
-    gap: 16px;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 14px;
 }
 
 .policy-card {
-    scroll-margin-top: 84px;
+    scroll-margin-top: 80px;
+    min-width: 0;
+    overflow-wrap: anywhere;
     background: #fff;
     border: 1px solid var(--line);
-    border-radius: 22px;
-    padding: 24px 20px;
+    border-radius: 20px;
+    padding: 22px 16px;
 }
 
 .policy-card h2 {
-    font: 700 24px "Space Grotesk";
+    font: 700 22px "Space Grotesk";
     letter-spacing: -.04em;
     line-height: 1.15;
-    margin: 8px 0 14px;
+    margin: 8px 0 12px;
     color: var(--ink);
 }
 
 .policy-card h3 {
-    font: 700 16px "Space Grotesk";
+    font: 700 15.5px "Space Grotesk";
     letter-spacing: -.02em;
-    margin: 22px 0 8px;
+    margin: 20px 0 8px;
     color: var(--ink);
 }
 
 .policy-card p {
     margin: 0 0 12px;
-    font-size: 14px;
-    line-height: 1.7;
+    font-size: 13.5px;
+    line-height: 1.68;
     color: #36423a;
 }
 
@@ -1586,36 +1642,37 @@ h2 strong {
 
 .policy-card ul {
     margin: 0 0 14px;
-    padding-left: 20px;
+    padding-left: 18px;
     display: grid;
     gap: 7px;
 }
 
 .policy-card li {
-    font-size: 14px;
-    line-height: 1.65;
+    font-size: 13.5px;
+    line-height: 1.62;
     color: #36423a;
 }
 
 .policy-callout {
     margin: 14px 0;
-    padding: 14px 16px;
+    padding: 13px 14px;
     border-radius: 14px;
     background: var(--soft);
     border: 1px solid #ccebd5;
-    font-size: 13.5px;
-    line-height: 1.65;
+    font-size: 13px;
+    line-height: 1.6;
     color: var(--ink);
 }
 
 .policy-contact-grid {
     margin: 14px 0;
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-    gap: 10px;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 9px;
 }
 
 .policy-contact-grid > div {
+    min-width: 0;
     padding: 12px 14px;
     border-radius: 14px;
     background: #f5faf6;
@@ -1642,19 +1699,24 @@ h2 strong {
 
 .policy-actions {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
-    gap: 10px;
-    margin: 18px 0;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 9px;
+    margin: 16px 0;
 }
 
 .policy-actions a {
     display: flex;
     align-items: center;
     gap: 12px;
-    padding: 13px 15px;
+    padding: 12px 14px;
     border-radius: 15px;
     border: 1px solid #2a352e;
     background: #172019;
+}
+
+.policy-actions a > div {
+    min-width: 0;
+    flex: 1;
 }
 
 .policy-actions a:hover {
@@ -1686,17 +1748,6 @@ h2 strong {
 
 .policy-thanks {
     font-size: 13px;
-}
-
-@media (min-width: 720px) {
-    .policy-card {
-        padding: 30px 28px;
-    }
-
-    .policy-toc {
-        flex-wrap: wrap;
-        overflow-x: visible;
-    }
 }
 
 
@@ -1788,109 +1839,6 @@ h2 strong {
     to {
         opacity: 1;
         transform: scale(1);
-    }
-}
-
-
-/* ============================================================
-   MOBILE OPTIMIZATION
-   ============================================================ */
-
-@media (max-width: 380px) {
-
-    .hero {
-        padding-left: 14px;
-        padding-right: 14px;
-    }
-
-    .hero-3d {
-        height: 390px;
-        border-radius: 25px;
-    }
-
-    .place-building {
-        width: 64px;
-        height: 64px;
-        border-radius: 18px;
-    }
-
-    .safkart-cube {
-        width: 112px;
-        height: 112px;
-    }
-
-    .delivery-rider {
-        width: 92px;
-        height: 110px;
-    }
-
-    .r1 {
-        width: 250px;
-        height: 180px;
-    }
-
-    .home-place {
-        left: 3%;
-    }
-
-    .customer-place {
-        right: 2%;
-    }
-}
-
-
-@media (min-width: 381px) and (max-width: 430px) {
-
-    .hero-3d {
-        height: 425px;
-    }
-
-    .place-building {
-        width: 72px;
-        height: 72px;
-    }
-
-    .safkart-cube {
-        width: 125px;
-        height: 125px;
-    }
-
-    .delivery-rider {
-        width: 102px;
-        height: 122px;
-    }
-
-    .r1 {
-        width: 280px;
-        height: 200px;
-    }
-}
-
-
-@media (min-width: 431px) {
-
-    .hero-3d {
-        height: 450px;
-    }
-
-    .place-building {
-        width: 82px;
-        height: 82px;
-    }
-
-    .safkart-cube {
-        width: 145px;
-        height: 145px;
-    }
-
-    .delivery-rider {
-        width: 115px;
-        height: 138px;
-    }
-
-    .r1 {
-        width: 310px;
-        height: 220px;
     }
 }
 
