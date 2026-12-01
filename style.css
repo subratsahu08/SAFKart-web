@@ -139,25 +139,29 @@ nav {
 
 nav.open {
     position: absolute;
-    top: 64px;
-    left: 12px;
-    right: 12px;
+    top: 68px;
+    right: 14px;
+    left: auto;
+    width: 205px;
+    max-width: calc(100% - 28px);
     display: grid;
-    gap: 4px;
-    padding: 10px;
-    background: rgba(255, 255, 255, .97);
+    gap: 3px;
+    padding: 8px;
+    background: #fff;
     border: 1px solid var(--line);
-    border-radius: 18px;
-    box-shadow: 0 18px 45px rgba(10, 30, 15, .12);
+    border-radius: 16px;
+    box-shadow: 0 18px 42px rgba(10, 30, 15, .14);
 }
 
 nav a {
-    padding: 14px;
-    border-radius: 12px;
+    display: block;
+    padding: 11px 14px;
+    border-radius: 11px;
     font-size: 13px;
     font-weight: 700;
 }
 
+nav a:hover,
 nav a:active,
 nav a.active {
     background: var(--soft);

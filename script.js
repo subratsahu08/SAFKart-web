@@ -55,7 +55,14 @@ const menu = $("#menu");
 const nav = $("#nav");
 
 if (menu && nav) {
-    menu.addEventListener("click", () => {
+    function closeNav() {
+        nav.classList.remove("open");
+        menu.setAttribute("aria-expanded", "false");
+        menu.setAttribute("aria-label", "Open navigation");
+    }
+
+    menu.addEventListener("click", (e) => {
+        e.stopPropagation();
         const open = nav.classList.toggle("open");
 
         menu.setAttribute(
@@ -72,19 +79,19 @@ if (menu && nav) {
     });
 
     $$("nav a").forEach((link) => {
-        link.addEventListener("click", () => {
-            nav.classList.remove("open");
+        link.addEventListener("click", closeNav);
+    });
 
-            menu.setAttribute(
-                "aria-expanded",
-                "false"
-            );
+    document.addEventListener("click", (e) => {
+        if (nav.classList.contains("open") && !nav.contains(e.target) && !menu.contains(e.target)) {
+            closeNav();
+        }
+    });
 
-            menu.setAttribute(
-                "aria-label",
-                "Open navigation"
-            );
-        });
+    document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape" && nav.classList.contains("open")) {
+            closeNav();
+        }
     });
 }
 
