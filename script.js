@@ -102,9 +102,19 @@ if (menu && nav) {
 
 const scene = $("#hero3d");
 const rider = $("#deliveryRider");
+const riderImg = rider ? rider.querySelector(".rider-image") : null;
 const payment = $("#payment");
 const handover = $("#handover");
 const status = $("#deliveryStatus");
+
+const RIDER_RIGHT_SRC = "assets/hero/rider.png";
+const RIDER_LEFT_SRC = "assets/hero/rider-left.png";
+let riderDirection = 1;
+
+if (riderImg) {
+    const preloadLeft = new Image();
+    preloadLeft.src = RIDER_LEFT_SRC;
+}
 
 let animationStart = performance.now();
 
@@ -194,6 +204,11 @@ function setRiderPosition(
 
     if (!rider) return;
 
+    if (riderImg && riderDirection !== direction) {
+        riderDirection = direction;
+        riderImg.src = direction < 0 ? RIDER_LEFT_SRC : RIDER_RIGHT_SRC;
+    }
+
     rider.style.left =
         `${x}px`;
 
@@ -202,7 +217,7 @@ function setRiderPosition(
 
     rider.style.transform =
         `translate(-50%, -50%)
-         scaleX(${direction * scale})`;
+         scale(${scale})`;
 }
 
 
